@@ -15,12 +15,18 @@ public:
 
     // Constructor
     Character(string n, int l = 1, int exp = 0, int hp = 100) 
-        : name(n), level(l), experience(exp), health(hp) {}
+        : name(n), level(l), experience(exp), health(hp) {
+        cout << "Resource aquired..." << endl;
+    }
 
     // Display character information
     void displayInfo() const {
-        cout << "Character: " << name << " | Level: " << level 
+        cout << "\nCharacter: " << name << " | Level: " << level 
              << " | Experience: " << experience << " | Health: " << health << endl;
+    }
+
+    ~Character(){
+        cout << "\nResource released..." << endl;
     }
 };
 
@@ -30,7 +36,12 @@ struct Node {
     Node* next;       // The pointer to the next node
     
     // Constructor for easier node creation
-    Node(string item, Node* nextNode = nullptr) : itemName(item), next(nextNode) {}
+    Node(string item, Node* nextNode = nullptr) : itemName(item), next(nextNode) {
+        cout << "\nResource aquired..." << endl; }
+    
+    ~Node() {
+        cout << "\nResource released..." << endl; }
+
 };
 
 // ========================================
@@ -57,12 +68,13 @@ void levelUp(Character& charRef) {
 // - Ensure health doesn't exceed a maximum (e.g., 100)
 // - Display healing message
 void healCharacter(Character& charRef, int healing) {
-    cout << "Healing..." << endl;
+    //cout << "Healing..." << endl;
     charRef.health += healing;
-    if (charRef.health > 100){
+    if (charRef.health >= 100){
         charRef.health = 100;
         cout << "Full health!" << endl;
     }
+    else { cout << "Current health: " << charRef.health << endl; }
 }
 
 // ========================================
@@ -78,6 +90,7 @@ void addItem(Node*& head, const string& item) {
 
     // TODO: Set the new node's next pointer to current head
     newNode -> next = head;
+    
     // TODO: Update head to point to new node
     head = newNode;
    
@@ -86,19 +99,23 @@ void addItem(Node*& head, const string& item) {
 // TODO: Implement displayInventory function
 // This function should traverse and display all items in the linked list
 void displayInventory(Node*& head) {
+    
     // TODO: Check if inventory is empty
     Node* temp = head;
+
     if (temp == nullptr){
         cout << "List is empty!" << endl;
         return;
     }
     
+    int cnt = 1;
     // TODO: Traverse the linked list using a pointer
     while (temp != nullptr){
-        cout << temp -> itemName << " | ";
-        temp = temp -> next;
+        cout << "Item " << cnt << " : " << temp->itemName << endl;      // TODO: Display each item name
+        temp = temp -> next;                                            // Update pointer
+        cnt++;
     }
-    // TODO: Display each item name
+    cout << endl;
     // Hint: Use a while loop with current->next
 }
 
@@ -106,32 +123,62 @@ void displayInventory(Node*& head) {
 // This function should remove the first occurrence of an item from the list
 // Return true if item was found and removed, false otherwise
 bool removeItem(Node*& head, const string& item) {
-    Node* temp = head;
+    
     // TODO: Handle empty list case
-    if (temp == nullptr){
+    if (head == nullptr){
         cout << "Empty list!" << endl;
         return false;
     }
     
     // TODO: Handle case where first item matches
-    if (temp -> itemName == item){
-        // Move the head ptr to the next node
-        head = temp -> next;
-        delete(temp);
+    if (head -> itemName == item){
+        cout << "First item..." << endl;
+        Node* temp = head;      // Store the current head node in a temporary variable
+        head = head-> next;     // Move the head pointer to the next node
+
+        //delete(temp);           // Delete the temporary node
+        //temp->next = nullptr;
+
         return true;
     }
     
-    Node* prev = nullptr;
+    Node* second_to_last = head;
     // TODO: Handle case where last item matches
-    // TODO: Traverse list to find item
-    while (temp != nullptr){
-        prev = temp;
-        temp = temp ->next;
+    while (second_to_last -> next -> next != nullptr){ // TODO: Traverse list to find the second-to-last node
+        second_to_last = second_to_last-> next;        // TODO: Update pointers to remove node
     }
-    
-    // TODO: Update pointers to remove node
-    // TODO: Delete the removed node
-    // TODO: Return appropriate boolean value
+
+    if (second_to_last->itemName == item) {            // TODO: Handle case where item matches
+        cout << "Last..." << endl;
+        //delete(second_to_last);                        // TODO: Delete the removed node
+        //second_to_last->next = nullptr;                     
+        return true;
+    }
+    /*else {
+        //delete(second_to_last);
+        //second_to_last->next = nullptr;
+        return false;                               // TODO: Return appropriate boolean value
+    }*/
+    // TODO: Handle case where item matches (base case)
+
+    Node* curr = head;
+    // Traverse the list to reach before the target node
+    while (curr-> next != nullptr){
+        if (curr -> next -> itemName == item){
+            Node* target = curr->next;
+            curr -> next = curr->next->next;
+            //delete(target);
+            //target-> next = nullptr;
+            return true;
+        }
+        curr = curr->next;      // Update pointer
+    }
+
+    //delete(curr);
+    //curr->next = nullptr;
+
+    return false;       // If item not found
+
 }
 
 // ========================================
@@ -142,29 +189,60 @@ bool removeItem(Node*& head, const string& item) {
 // This function should dynamically allocate an array of integers
 // Parameters: int initialSize
 // Return: pointer to the allocated array
-int* createScoreArray(/* TODO: Add parameter */) {
-    // TODO: Allocate array using new
+ // Hint: int* scores = new int[initialSize];
+
+int* createScoreArray(int initialSize) {
+
+    if (initialSize <= 0 ){
+        return nullptr;
+    }
+
+    int* scores = new int[initialSize];     // TODO: Allocate array using new
+     
     // TODO: Initialize all elements to 0
-    // TODO: Return pointer to array
-    // Hint: int* scores = new int[initialSize];
+    for (int i = 0; i < initialSize; i++){
+        *(scores + i) = 0;
+    }
+  
+    return scores;      // TODO: Return pointer to array
 }
 
 // TODO: Implement displayScores function
 // This function should display all scores in the array
 // Parameters: int* scores, int size
-void displayScores(/* TODO: Add parameters */) {
+void displayScores(int* scores, int size) {
+
     // TODO: Check if scores pointer is valid
+    if (scores == nullptr) {
+        cout << "Invalid pointer" << endl;
+        return;
+    }
+    
     // TODO: Loop through array and display each score
+    for (int i = 0; i < size; i++){
+        cout << "Score " << i + 1 << " : " << *(scores + i) << endl;
+    }
 }
 
 // TODO: Implement updateScore function
 // This function should safely update a score at given index
 // Parameters: int* scores, int size, int index, int newScore
 // Return: true if update successful, false if invalid index
-bool updateScore(/* TODO: Add parameters */) {
+
+bool updateScore(int* scores, int size, int index, int newScore) {
+
     // TODO: Validate parameters (scores not null, valid index)
-    // TODO: Update score at index
-    // TODO: Return success/failure status
+    if (scores == nullptr) {
+        cout << "Invalid pointer" << endl;
+        return false;
+    } else if (index < 0 || index >= size){
+        cout << "Out of range" << endl;
+        return false;
+    } else{
+        *(scores + index) = newScore;      // TODO: Update score at index
+        cout << "Updated score[" << index << "] = " << newScore << endl;
+        return true;                       // TODO: Return success/failure status
+    }
 }
 
 // ========================================
@@ -173,22 +251,51 @@ bool updateScore(/* TODO: Add parameters */) {
 
 // TODO: Implement safeDeleteArray function
 // This function should safely delete a dynamically allocated array
-void safeDeleteArray(/* TODO: Add parameters */) {
+
+void safeDeleteArray(int*& scores) {
+    
     // TODO: Check if pointer is not null
-    // TODO: Delete the array using delete[]
-    // TODO: Set pointer to nullptr (passed by reference)
+    if (scores != nullptr) {
+        cout << "Deleting..." << endl;
+        delete[] scores;        // TODO: Delete the array using delete[]
+        scores = nullptr;       // TODO: Set pointer to nullptr (passed by reference)
+        cout << "Score array deleted safely." << endl;
+
+    } else { 
+       cout << "Array already null, no deletion needed." << endl; }
+    cout << endl;
 }
 
 // TODO: Implement clearInventory function
 // This function should safely delete all nodes in the linked list
-void clearInventory(/* TODO: Add parameter */) {
-    // TODO: Create temporary pointer
+void clearInventory(Node*& head) {
+    cout << "Clearing inventory..." << endl;
+    
+    Node* temp; // TODO: Create temporary pointer
+    int itemCount = 0;
+    
     // TODO: Loop through list
-    // TODO: Store current node in temp
-    // TODO: Move to next node
-    // TODO: Delete temp node
-    // TODO: Set head to nullptr when done
+    while (head != nullptr){
+        temp = head;        // TODO: Store current node in temp
+        head = head->next;  // TODO: Move to next node
+        delete temp;        // TODO: Delete temp node
+        //temp->next = nullptr;       // TODO: Set head to nullptr when done
+        itemCount++;
+    }
+    cout << "Inventory cleared. " << itemCount << " items deleted." << endl;
 }
+
+// Additional utility function for demonstration
+int countInventoryItems(Node* head) {
+    int count = 0;
+    Node* current = head;
+    while (current != nullptr) {
+        count++;
+        current = current->next;
+    }
+    return count;
+}
+
 
 // ========================================
 // MAIN FUNCTION - Testing Ground
@@ -218,51 +325,68 @@ int main() {
     
     // TODO: Test addItem function
     cout << "Adding items to inventory..." << endl;
-    //addItem(inventory, "Health Potion");
-    //addItem(inventory, "Magic Sword");
-    //addItem(inventory, "Shield");
-    
+    cout << endl;
+    addItem(inventory, "Health Potion");
+    addItem(inventory, "Magic Sword");
+    addItem(inventory, "Shield");
+
     // TODO: Test displayInventory function
-    cout << "Current inventory:" << endl;
+    cout << "\nCurrent inventory:" << endl;
     displayInventory(inventory);
-    
+
+    // Display number of items
+    cout << "Number of items: " << countInventoryItems(inventory) << endl;
+    cout << endl;
     // TODO: Test removeItem function
-    //cout << "Removing 'Health Potion' from inventory..." << endl;
-    // if (removeItem(inventory, "Health Potion")) {
-    //     cout << "Item removed successfully!" << endl;
-    // } else {
-    //     cout << "Item not found!" << endl;
-    // }
-    // displayInventory(inventory);
-    
+    cout << "Removing 'Health Potion' from inventory..." << endl;
+    if (removeItem(inventory, "Health Potion")) {
+         cout << "Item removed successfully!" << endl;
+     } else {
+         cout << "Item not found!" << endl;
+     }
+    displayInventory(inventory);
+
+    // Display number of items
+    cout << "Number of items: " << countInventoryItems(inventory) << endl;
+    cout << endl;
+
     // Test Step 3: Dynamic Memory for Game Stats
     cout << "\n--- Step 3: Dynamic Score Management ---" << endl;
     const int numScores = 5;
     
     // TODO: Test createScoreArray function
-    // int* gameScores = createScoreArray(numScores);
-    
+    int* gameScores = createScoreArray(numScores);
+    displayScores(gameScores, numScores);
+    cout << endl;
+
     // TODO: Test updateScore function
-    // updateScore(gameScores, numScores, 0, 1500);
-    // updateScore(gameScores, numScores, 2, 2300);
-    // updateScore(gameScores, numScores, 4, 1800);
+    updateScore(gameScores, numScores, 0, 1500);
+    updateScore(gameScores, numScores, 2, 2300);
+    updateScore(gameScores, numScores, 4, 1800);
     
     // TODO: Test displayScores function
-    cout << "Game scores:" << endl;
-    // displayScores(gameScores, numScores);
-    
+    cout << "\nGame scores:" << endl;
+    displayScores(gameScores, numScores);
+
     // Test Step 4: Cleanup and Safety
     cout << "\n--- Step 4: Safe Memory Cleanup ---" << endl;
     
     // TODO: Test safeDeleteArray function
-    // safeDeleteArray(gameScores);
+    safeDeleteArray(gameScores);
     
     // TODO: Test clearInventory function
-    // clearInventory(inventory);
-    
-    cout << "All memory cleaned up safely!" << endl;
+    clearInventory(inventory);
+
+    // Demonstrate that all pointers are now null
+    cout << "\nFinal safety check:" << endl;
+    cout << endl;
+    cout << "gameScores pointer: " << (gameScores == nullptr ? "NULL" : "NOT NULL") << endl;
+    cout << "inventory pointer: " << (inventory == nullptr ? "NULL" : "NOT NULL") << endl;
+
+    cout << "\nAll memory cleaned up safely!" << endl;
     cout << "\n=== Adventure Game Demo Complete ===" << endl;
-    
+    cout << endl;
+
     return 0;
 }
 

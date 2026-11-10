@@ -142,6 +142,7 @@
     <ClCompile Include="lab1.cpp" />
     <ClCompile Include="NewFile.cpp" />
     <ClCompile Include="purchaseCode.cpp" />
+    <ClCompile Include="purchaseCode_new.cpp" />
     <ClCompile Include="refs_ptrs.cpp" />
     <ClCompile Include="Source.cpp" />
   </ItemGroup>
