@@ -129,15 +129,16 @@ bool removeItem(Node*& head, const string& item) {
         cout << "Empty list!" << endl;
         return false;
     }
-    
+
+    Node* temp = head;
     // TODO: Handle case where first item matches
     if (head -> itemName == item){
         cout << "First item..." << endl;
-        Node* temp = head;      // Store the current head node in a temporary variable
+              // Store the current head node in a temporary variable
         head = head-> next;     // Move the head pointer to the next node
 
-        //delete(temp);           // Delete the temporary node
-        //temp->next = nullptr;
+        delete(temp);           // Delete the temporary node
+        temp->next = nullptr;
 
         return true;
     }
@@ -150,8 +151,8 @@ bool removeItem(Node*& head, const string& item) {
 
     if (second_to_last->itemName == item) {            // TODO: Handle case where item matches
         cout << "Last..." << endl;
-        //delete(second_to_last);                        // TODO: Delete the removed node
-        //second_to_last->next = nullptr;                     
+        delete(second_to_last);                        // TODO: Delete the removed node
+        second_to_last->next = nullptr;                     
         return true;
     }
     /*else {
@@ -159,23 +160,28 @@ bool removeItem(Node*& head, const string& item) {
         //second_to_last->next = nullptr;
         return false;                               // TODO: Return appropriate boolean value
     }*/
+
     // TODO: Handle case where item matches (base case)
 
     Node* curr = head;
+    Node* target = curr->next;
+
     // Traverse the list to reach before the target node
     while (curr-> next != nullptr){
         if (curr -> next -> itemName == item){
-            Node* target = curr->next;
+            //Node* target = curr->next;
             curr -> next = curr->next->next;
+            
             //delete(target);
             //target-> next = nullptr;
+            
             return true;
         }
         curr = curr->next;      // Update pointer
     }
 
-    //delete(curr);
-    //curr->next = nullptr;
+    delete(curr);
+    curr->next = nullptr;
 
     return false;       // If item not found
 
