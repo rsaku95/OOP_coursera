@@ -1,0 +1,1483 @@
+Opened file: memory_log.txt
+
+Allocated: 96 bytes to: 2501645906000[SINGLE]
+
+Allocated: 31 bytes to: 2501645933056[SINGLE]
+
+Allocated: 61 bytes to: 2501645915936[SINGLE]
+
+Deallocated: 31 bytes from: 2501645933056[SINGLE]
+
+Allocated: 42 bytes to: 2501645880672[SINGLE]
+
+Deallocated: 61 bytes from: 2501645915936[SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2410858473264[SINGLE]
+
+Allocated: 96 bytes to: 2410858510784[SINGLE]
+
+Allocated: 31 bytes to: 2410858526464[SINGLE]
+
+Allocated: 61 bytes to: 2410858492512[SINGLE]
+
+Deallocated: 31 bytes from: 2410858526464[SINGLE]
+
+Allocated: 42 bytes to: 2410858466400[SINGLE]
+
+Deallocated: 61 bytes from: 2410858492512[SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 3099893491504[SINGLE]
+
+Allocated: 96 bytes to: 3099893518032[SINGLE]
+
+Allocated: 31 bytes to: 3099893546112[SINGLE]
+
+Allocated: 61 bytes to: 3099893522032[SINGLE]
+
+Deallocated: 31 bytes from: 3099893546112[SINGLE]
+
+Allocated: 42 bytes to: 3099893487904[SINGLE]
+
+Deallocated: 61 bytes from: 3099893522032[SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2366962686464[SINGLE]
+
+Allocated: 96 bytes to: 2366962674608[SINGLE]
+
+Allocated: 31 bytes to: 2366962698912[SINGLE]
+
+Allocated: 61 bytes to: 2366962688960[SINGLE]
+
+Deallocated: 31 bytes from: 2366962698912[SINGLE]
+
+Allocated: 42 bytes to: 2366962651424[SINGLE]
+
+Deallocated: 61 bytes from: 2366962688960[SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2009336112944 [SINGLE]
+
+Allocated: 96 bytes to: 2009336139472 [SINGLE]
+
+Allocated: 31 bytes to: 2009336160144 [SINGLE]
+
+Allocated: 61 bytes to: 2009336143040 [SINGLE]
+
+Deallocated: 31 bytes from: 2009336160144[SINGLE]
+
+Allocated: 42 bytes to: 2009336107104 [SINGLE]
+
+Deallocated: 61 bytes from: 2009336143040[SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 3115850590000 [SINGLE]
+
+Allocated: 96 bytes to: 3115850616528 [SINGLE]
+
+Allocated: 31 bytes to: 3115850648496 [SINGLE]
+
+Allocated: 61 bytes to: 3115850625440 [SINGLE]
+
+Deallocated: 31 bytes from: 3115850648496 [SINGLE]
+
+Allocated: 42 bytes to: 3115850583968 [SINGLE]
+
+Deallocated: 61 bytes from: 3115850625440 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2299133880112 [SINGLE]
+
+Allocated: 96 bytes to: 2299133906640 [SINGLE]
+
+Allocated: 31 bytes to: 2299133933600 [SINGLE]
+
+Allocated: 61 bytes to: 2299133911072 [SINGLE]
+
+Deallocated: 31 bytes from: 2299133933600 [SINGLE]
+
+Allocated: 42 bytes to: 2299133873376 [SINGLE]
+
+Deallocated: 61 bytes from: 2299133911072 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1940622094496 [SINGLE]
+
+Allocated: 96 bytes to: 1940622102224 [SINGLE]
+
+Allocated: 31 bytes to: 1940622174640 [SINGLE]
+
+Allocated: 61 bytes to: 1940622125600 [SINGLE]
+
+Deallocated: 31 bytes from: 1940622174640 [SINGLE]
+
+Allocated: 42 bytes to: 1940622071648 [SINGLE]
+
+Deallocated: 61 bytes from: 1940622125600 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2006557733296 [SINGLE]
+
+Deallocated: 4 bytes from: 2006557733296 [SINGLE]
+
+Allocated: 50 bytes to: 2006557707168 [ARRAY]
+
+Deallocated: 50 bytes from: 2006557707168 [ARRAY]
+
+Allocated: 4 bytes to: 2006557733296 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2470332524336 [SINGLE]
+
+Deallocated: 4 bytes from: 2470332524336 [SINGLE]
+
+Allocated: 50 bytes to: 2470332520416 [ARRAY]
+
+Deallocated: 50 bytes from: 2470332520416 [ARRAY]
+
+Allocated: 4 bytes to: 2470332524336 [SINGLE]
+
+Deallocated: 4 bytes from: 2470332524336 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2151650570672 [SINGLE]
+
+Deallocated: 4 bytes from: 2151650570672 [SINGLE]
+
+Allocated: 50 bytes to: 2151650547488 [ARRAY]
+
+Deallocated: 50 bytes from: 2151650547488 [ARRAY]
+
+Allocated: 4 bytes to: 2151650570672 [SINGLE]
+
+Deallocated: 4 bytes from: 2151650570672 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1994392292368 [SINGLE]
+
+Deallocated: 4 bytes from: 1994392292368 [SINGLE]
+
+Allocated: 50 bytes to: 1994392259616 [ARRAY]
+
+Deallocated: 50 bytes from: 1994392259616 [ARRAY]
+
+Allocated: 4 bytes to: 1994392292368 [SINGLE]
+
+Deallocated: 4 bytes from: 1994392292368 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2547957386224 [SINGLE]
+
+Deallocated: 4 bytes from: 2547957386224 [SINGLE]
+
+Allocated: 50 bytes to: 2547957355552 [ARRAY]
+
+Deallocated: 50 bytes from: 2547957355552 [ARRAY]
+
+Allocated: 4 bytes to: 2547957386224 [SINGLE]
+
+Deallocated: 4 bytes from: 2547957386224 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2278920873776 [SINGLE]
+
+Deallocated: 4 bytes from: 2278920873776 [SINGLE]
+
+Allocated: 50 bytes to: 2278920868512 [ARRAY]
+
+Deallocated: 50 bytes from: 2278920868512 [ARRAY]
+
+Allocated: 4 bytes to: 2278920873776 [SINGLE]
+
+Deallocated: 4 bytes from: 2278920873776 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1677046048560 [SINGLE]
+
+Deallocated: 4 bytes from: 1677046048560 [SINGLE]
+
+Allocated: 50 bytes to: 1677046042656 [ARRAY]
+
+Deallocated: 50 bytes from: 1677046042656 [ARRAY]
+
+Allocated: 4 bytes to: 1677046048560 [SINGLE]
+
+Deallocated: 4 bytes from: 1677046048560 [SINGLE]
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1371349660560 [SINGLE]
+
+Deallocated: 4 bytes from: 1371349660560 [SINGLE]
+
+Allocated: 50 bytes to: 1371349635200 [ARRAY]
+
+Deallocated: 50 bytes from: 1371349635200 [ARRAY]
+
+Allocated: 4 bytes to: 1371349660560 [SINGLE]
+
+Deallocated: 4 bytes from: 1371349660560 [SINGLE]
+
+No memory leaks detected!
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 2266902376144 [SINGLE]
+
+Deallocated: 4 bytes from: 2266902376144 [SINGLE]
+
+Allocated: 50 bytes to: 2266902351168 [ARRAY]
+
+Deallocated: 50 bytes from: 2266902351168 [ARRAY]
+
+Allocated: 4 bytes to: 2266902376144 [SINGLE]
+
+Deallocated: 4 bytes from: 2266902376144 [SINGLE]
+
+Memory allocation/deallocation was successful. No memory leaks detected!
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1506793967616 [SINGLE]
+
+Deallocated: 4 bytes from: 1506793967616 [SINGLE]
+
+Allocated: 50 bytes to: 1506793934976 [ARRAY]
+
+Deallocated: 50 bytes from: 1506793934976 [ARRAY]
+
+Allocated: 4 bytes to: 1506793967616 [SINGLE]
+
+Deallocated: 4 bytes from: 1506793967616 [SINGLE]
+
+Memory allocation/deallocation was successful. No memory leaks detected!
+
+File closed!
+
+Opened file: memory_log.txt
+
+Allocated: 4 bytes to: 1773129519104 [SINGLE]
+
+Deallocated: 4 bytes from: 1773129519104 [SINGLE]
+
+Allocated: 50 bytes to: 1773129486400 [ARRAY]
+
+Deallocated: 50 bytes from: 1773129486400 [ARRAY]
+
+Allocated: 4 bytes to: 1773129519104 [SINGLE]
+
+Deallocated: 4 bytes from: 1773129519104 [SINGLE]
+
+Memory allocation/deallocation was successful. No memory leaks detected!
+
+File closed!
+
+Opened file: memory_log.txt
+, at: 2026-12-23 18:03:00
+Allocated: 4 bytes to: 1930937777792 [SINGLE]
+, at: 2026-12-23 18:03:00
+Deallocated: 4 bytes from: 1930937777792 [SINGLE]
+, at: 2026-12-23 18:03:00
+Allocated: 50 bytes to: 1930937880672 [ARRAY]
+, at: 2026-12-23 18:03:00
+Deallocated: 50 bytes from: 1930937880672 [ARRAY]
+, at: 2026-12-23 18:03:00
+Allocated: 4 bytes to: 1930937777792 [SINGLE]
+, at: 2026-12-23 18:03:00
+Deallocated: 4 bytes from: 1930937777792 [SINGLE]
+, at: 2026-12-23 18:03:00
+Memory allocation/deallocation was successful. No memory leaks detected!
+, at: 2026-12-23 18:03:00
+File closed!
+, at: 2026-12-23 18:03:00
+2026-12-23 18:04:35
+Opened file: memory_log.txt
+
+2026-12-23 18:04:35
+Allocated: 4 bytes to: 2729454235552 [SINGLE]
+
+2026-12-23 18:04:35
+Deallocated: 4 bytes from: 2729454235552 [SINGLE]
+
+2026-12-23 18:04:35
+Allocated: 50 bytes to: 2729454191904 [ARRAY]
+
+2026-12-23 18:04:35
+Deallocated: 50 bytes from: 2729454191904 [ARRAY]
+
+2026-12-23 18:04:35
+Allocated: 4 bytes to: 2729454235552 [SINGLE]
+
+2026-12-23 18:04:35
+Deallocated: 4 bytes from: 2729454235552 [SINGLE]
+
+2026-12-23 18:04:35
+Memory allocation/deallocation was successful. No memory leaks detected!
+
+2026-12-23 18:04:35
+File closed!
+
+2026-12-23 18:07:20
+Opened file: memory_log.txt
+
+2026-12-23 18:07:20
+Allocated: 4 bytes to: 1703656694784 [SINGLE]
+
+2026-12-23 18:07:20
+Deallocated: 4 bytes from: 1703656694784 [SINGLE]
+
+2026-12-23 18:07:20
+Allocated: 50 bytes to: 1703656808272 [ARRAY]
+
+2026-12-23 18:07:20
+Deallocated: 50 bytes from: 1703656808272 [ARRAY]
+
+2026-12-23 18:07:20
+Allocated: 4 bytes to: 1703656694784 [SINGLE]
+
+2026-12-23 18:07:20
+Deallocated: 4 bytes from: 1703656694784 [SINGLE]
+
+2026-12-23 18:07:20
+Memory allocation/deallocation was successful. No memory leaks detected!
+
+2026-12-23 18:07:20
+File closed!
+
+Opened file: memory_log.txt
+2026-12-23 18:08:34
+Allocated: 4 bytes to: 1300155756464 [SINGLE]
+2026-12-23 18:08:34
+Deallocated: 4 bytes from: 1300155756464 [SINGLE]
+2026-12-23 18:08:34
+Allocated: 50 bytes to: 1300155718320 [ARRAY]
+2026-12-23 18:08:34
+Deallocated: 50 bytes from: 1300155718320 [ARRAY]
+2026-12-23 18:08:34
+Allocated: 4 bytes to: 1300155756464 [SINGLE]
+2026-12-23 18:08:34
+Deallocated: 4 bytes from: 1300155756464 [SINGLE]
+2026-12-23 18:08:34
+Memory allocation/deallocation was successful. No memory leaks detected!
+2026-12-23 18:08:34
+File closed!
+2026-12-23 18:08:34
+Opened file: memory_log.txt
+2026-12-23 18:10:00
+Allocated: 4 bytes to: 2292513574880 [SINGLE]
+2026-12-23 18:10:00
+Deallocated: 4 bytes from: 2292513574880 [SINGLE]
+2026-12-23 18:10:00
+Allocated: 50 bytes to: 2292513678048 [ARRAY]
+2026-12-23 18:10:00
+Deallocated: 50 bytes from: 2292513678048 [ARRAY]
+2026-12-23 18:10:00
+Allocated: 4 bytes to: 2292513574880 [SINGLE]
+2026-12-23 18:10:00
+Deallocated: 4 bytes from: 2292513574880 [SINGLE]
+2026-12-23 18:10:00
+Memory allocation/deallocation was successful. No memory leaks detected!
+2026-12-23 18:10:00
+File closed!
+2026-12-23 18:10:00
+[2026-12-23 18:11:09]Opened file: memory_log.txt
+
+[2026-12-23 18:11:09]Allocated: 4 bytes to: 2080353808320 [SINGLE]
+
+[2026-12-23 18:11:09]Deallocated: 4 bytes from: 2080353808320 [SINGLE]
+
+[2026-12-23 18:11:09]Allocated: 50 bytes to: 2080353988816 [ARRAY]
+
+[2026-12-23 18:11:09]Deallocated: 50 bytes from: 2080353988816 [ARRAY]
+
+[2026-12-23 18:11:09]Allocated: 4 bytes to: 2080353808320 [SINGLE]
+
+[2026-12-23 18:11:09]Deallocated: 4 bytes from: 2080353808320 [SINGLE]
+
+[2026-12-23 18:11:09]Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:11:09]File closed!
+
+[2026-12-23 18:11:27]Opened file: memory_log.txt
+
+[2026-12-23 18:11:27]Allocated: 4 bytes to: 1295835393920 [SINGLE]
+
+[2026-12-23 18:11:27]Deallocated: 4 bytes from: 1295835393920 [SINGLE]
+
+[2026-12-23 18:11:27]Allocated: 50 bytes to: 1295835578576 [ARRAY]
+
+[2026-12-23 18:11:27]Deallocated: 50 bytes from: 1295835578576 [ARRAY]
+
+[2026-12-23 18:11:27]Allocated: 4 bytes to: 1295835393920 [SINGLE]
+
+[2026-12-23 18:11:27]Deallocated: 4 bytes from: 1295835393920 [SINGLE]
+
+[2026-12-23 18:11:27]Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:11:27]File closed!
+
+[2026-12-23 18:12:43]Opened file: memory_log.txt
+
+[2026-12-23 18:12:43]Allocated: 4 bytes to: 2293993197488 [SINGLE]
+
+[2026-12-23 18:12:43]Deallocated: 4 bytes from: 2293993197488 [SINGLE]
+
+[2026-12-23 18:12:43]Allocated: 50 bytes to: 2293993153648 [ARRAY]
+
+[2026-12-23 18:12:43]Deallocated: 50 bytes from: 2293993153648 [ARRAY]
+
+[2026-12-23 18:12:43]Allocated: 4 bytes to: 2293993197488 [SINGLE]
+
+[2026-12-23 18:12:43]Deallocated: 4 bytes from: 2293993197488 [SINGLE]
+
+[2026-12-23 18:12:43]Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:12:43]File closed!
+
+[2026-12-23 18:13:27] 
+Opened file: memory_log.txt
+[2026-12-23 18:13:27] Allocated: 4 bytes to: 2169821851520 [SINGLE]
+
+[2026-12-23 18:13:27] Deallocated: 4 bytes from: 2169821851520 [SINGLE]
+
+[2026-12-23 18:13:27] Allocated: 50 bytes to: 2169822033936 [ARRAY]
+
+[2026-12-23 18:13:27] Deallocated: 50 bytes from: 2169822033936 [ARRAY]
+
+[2026-12-23 18:13:27] Allocated: 4 bytes to: 2169821851520 [SINGLE]
+
+[2026-12-23 18:13:27] Deallocated: 4 bytes from: 2169821851520 [SINGLE]
+
+[2026-12-23 18:13:27] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:13:27] File closed!
+
+[2026-12-23 18:31:42] Opened file: memory_log.txt
+[2026-12-23 18:31:42] Allocated: 4 bytes to: 1433065055264 [SINGLE]
+
+[2026-12-23 18:31:42] Deallocated: 4 bytes from: 1433065055264 [SINGLE]
+
+[2026-12-23 18:31:42] Allocated: 50 bytes to: 1433065160992 [ARRAY]
+
+[2026-12-23 18:31:42] Deallocated: 50 bytes from: 1433065160992 [ARRAY]
+
+[2026-12-23 18:31:42] Allocated: 4 bytes to: 1433065055264 [SINGLE]
+
+[2026-12-23 18:31:42] Deallocated: 4 bytes from: 1433065055264 [SINGLE]
+
+[2026-12-23 18:31:42] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:31:42] File closed!
+
+[2026-12-23 18:37:58] Opened file: memory_log.txt
+[2026-12-23 18:37:58] Allocated: 4 bytes to: 1904904772064 [SINGLE]
+
+[2026-12-23 18:37:58] Deallocated: 4 bytes from: 1904904772064 [SINGLE]
+
+[2026-12-23 18:37:58] Allocated: 50 bytes to: 1904904874656 [ARRAY]
+
+[2026-12-23 18:37:58] Deallocated: 50 bytes from: 1904904874656 [ARRAY]
+
+[2026-12-23 18:37:58] Allocated: 4 bytes to: 1904904772064 [SINGLE]
+
+[2026-12-23 18:37:58] Deallocated: 4 bytes from: 1904904772064 [SINGLE]
+
+[2026-12-23 18:37:58] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-23 18:37:58] File closed!
+
+[2026-12-24 10:23:51] Opened file: memory_log.txt
+[2026-12-24 10:23:51] Allocated: 4 bytes to: 2803626733456 [SINGLE]
+
+[2026-12-24 10:23:51] Deallocated: 4 bytes from: 2803626733456 [SINGLE]
+
+[2026-12-24 10:23:51] Allocated: 50 bytes to: 2803626915424 [ARRAY]
+
+[2026-12-24 10:23:51] Deallocated: 50 bytes from: 2803626915424 [ARRAY]
+
+[2026-12-24 10:23:51] Allocated: 4 bytes to: 2803626733456 [SINGLE]
+
+[2026-12-24 10:23:51] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 10:23:51] File closed!
+
+[2026-12-24 10:35:33] Opened file: memory_log.txt
+[2026-12-24 10:35:33] Allocated: 4 bytes to: 2066250084272 [SINGLE]
+
+[2026-12-24 10:35:33] Deallocated: 4 bytes from: 2066250084272 [SINGLE]
+
+[2026-12-24 10:35:33] Allocated: 50 bytes to: 2066250251008 [ARRAY]
+
+[2026-12-24 10:35:33] Deallocated: 50 bytes from: 2066250251008 [ARRAY]
+
+[2026-12-24 10:35:33] Allocated: 4 bytes to: 2066250084272 [SINGLE]
+
+[2026-12-24 10:35:33] Deallocated: 4 bytes from: 2066250084272 [SINGLE]
+
+[2026-12-24 10:35:33] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:35:33] File closed!
+
+[2026-12-24 10:42:40] Opened file: memory_log.txt
+[2026-12-24 10:42:40] Allocated: 4 bytes to: 2111051150176 [SINGLE]
+
+[2026-12-24 10:42:40] Deallocated: 4 bytes from: 2111051150176 [SINGLE]
+
+[2026-12-24 10:42:40] Allocated: 50 bytes to: 2111051318816 [ARRAY]
+
+[2026-12-24 10:42:40] Deallocated: 50 bytes from: 2111051318816 [ARRAY]
+
+[2026-12-24 10:42:40] Allocated: 4 bytes to: 2111051150176 [SINGLE]
+
+[2026-12-24 10:42:40] Deallocated: 4 bytes from: 2111051150176 [SINGLE]
+
+[2026-12-24 10:42:40] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:42:40] File closed!
+
+[2026-12-24 10:44:05] Opened file: memory_log.txt
+[2026-12-24 10:44:05] Allocated: 4 bytes to: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:05] Deallocated: 4 bytes from: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:05] Allocated: 50 bytes to: 2459569276240 [ARRAY]
+
+[2026-12-24 10:44:05] Deallocated: 50 bytes from: 2459569276240 [ARRAY]
+
+[2026-12-24 10:44:05] Allocated: 4 bytes to: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:05] Deallocated: 4 bytes from: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:05] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:44:05] File closed!
+
+[2026-12-24 10:44:05] Opened file: memory_log.txt
+[2026-12-24 10:44:05] Allocated: 4 bytes to: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:05] Deallocated: 4 bytes from: 2459569165424 [SINGLE]
+
+[2026-12-24 10:44:48] Opened file: memory_log.txt
+[2026-12-24 10:44:48] Allocated: 4 bytes to: 1293932642208 [SINGLE]
+
+[2026-12-24 10:44:48] Deallocated: 4 bytes from: 1293932642208 [SINGLE]
+
+[2026-12-24 10:44:48] Allocated: 50 bytes to: 1293932605872 [ARRAY]
+
+[2026-12-24 10:44:48] Deallocated: 50 bytes from: 1293932605872 [ARRAY]
+
+[2026-12-24 10:44:48] Allocated: 4 bytes to: 1293932642208 [SINGLE]
+
+[2026-12-24 10:44:48] Deallocated: 4 bytes from: 1293932642208 [SINGLE]
+
+[2026-12-24 10:44:48] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:44:48] File closed!
+
+[2026-12-24 10:44:48] Opened file: memory_log.txt
+[2026-12-24 10:44:48] Allocated: 4 bytes to: 1293932642208 [SINGLE]
+
+[2026-12-24 10:44:48] Deallocated: 4 bytes from: 1293932642208 [SINGLE]
+
+[2026-12-24 10:49:33] Opened file: memory_log.txt
+[2026-12-24 10:49:33] Allocated: 4 bytes to: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Deallocated: 4 bytes from: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Allocated: 50 bytes to: 2332651609088 [ARRAY]
+
+[2026-12-24 10:49:33] Deallocated: 50 bytes from: 2332651609088 [ARRAY]
+
+[2026-12-24 10:49:33] Allocated: 4 bytes to: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Deallocated: 4 bytes from: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:49:33] File closed!
+
+[2026-12-24 10:49:33] Opened file: memory_log.txt
+[2026-12-24 10:49:33] Allocated: 4 bytes to: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Deallocated: 4 bytes from: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Allocated: 4 bytes to: 2332651646896 [SINGLE]
+
+[2026-12-24 10:49:33] Allocated: 31 bytes to: 2332651470384 [SINGLE]
+
+[2026-12-24 10:49:33] Allocated: 61 bytes to: 2332651604064 [SINGLE]
+
+[2026-12-24 10:49:33] Deallocated: 31 bytes from: 2332651470384 [SINGLE]
+
+[2026-12-24 10:49:33] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 10:49:33] Deallocated: 61 bytes from: 2332651604064 [SINGLE]
+
+[2026-12-24 10:51:16] Opened file: memory_log.txt
+[2026-12-24 10:51:16] Allocated: 4 bytes to: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Deallocated: 4 bytes from: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Allocated: 50 bytes to: 1782017874784 [ARRAY]
+
+[2026-12-24 10:51:16] Deallocated: 50 bytes from: 1782017874784 [ARRAY]
+
+[2026-12-24 10:51:16] Allocated: 4 bytes to: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Deallocated: 4 bytes from: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:51:16] File closed!
+
+[2026-12-24 10:51:16] Opened file: memory_log.txt
+[2026-12-24 10:51:16] Allocated: 4 bytes to: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Deallocated: 4 bytes from: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Allocated: 4 bytes to: 1782017683328 [SINGLE]
+
+[2026-12-24 10:51:16] Allocated: 31 bytes to: 1782017742496 [SINGLE]
+
+[2026-12-24 10:51:16] Allocated: 61 bytes to: 1782017870560 [SINGLE]
+
+[2026-12-24 10:51:16] Deallocated: 31 bytes from: 1782017742496 [SINGLE]
+
+[2026-12-24 10:51:16] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 10:51:16] Deallocated: 61 bytes from: 1782017870560 [SINGLE]
+
+[2026-12-24 10:51:16] Deallocated: 4 bytes from: 1782017683328 [SINGLE]
+
+[2026-12-24 10:55:18] Opened file: memory_log.txt
+[2026-12-24 10:55:18] Allocated: 4 bytes to: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Deallocated: 4 bytes from: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Allocated: 50 bytes to: 2476903022768 [ARRAY]
+
+[2026-12-24 10:55:18] Deallocated: 50 bytes from: 2476903022768 [ARRAY]
+
+[2026-12-24 10:55:18] Allocated: 4 bytes to: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Deallocated: 4 bytes from: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:55:18] File closed!
+
+[2026-12-24 10:55:18] Opened file: memory_log.txt
+[2026-12-24 10:55:18] Allocated: 4 bytes to: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Deallocated: 4 bytes from: 2476903067568 [SINGLE]
+
+[2026-12-24 10:55:18] Allocated: 20 bytes to: 2476903034240 [ARRAY]
+
+[2026-12-24 10:55:18] Allocated: 200 bytes to: 2476902876272 [ARRAY]
+
+[2026-12-24 10:55:18] Allocated: 50 bytes to: 2476903021680 [ARRAY]
+
+[2026-12-24 10:55:18] Deallocated: 20 bytes from: 2476903034240 [ARRAY]
+
+[2026-12-24 10:55:18] Deallocated: 200 bytes from: 2476902876272 [ARRAY]
+
+[2026-12-24 10:55:18] Deallocated: 50 bytes from: 2476903021680 [ARRAY]
+
+[2026-12-24 10:56:50] Opened file: memory_log.txt
+[2026-12-24 10:56:50] Allocated: 4 bytes to: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Deallocated: 4 bytes from: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Allocated: 50 bytes to: 2370024808752 [ARRAY]
+
+[2026-12-24 10:56:50] Deallocated: 50 bytes from: 2370024808752 [ARRAY]
+
+[2026-12-24 10:56:50] Allocated: 4 bytes to: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Deallocated: 4 bytes from: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 10:56:50] File closed!
+
+[2026-12-24 10:56:50] Opened file: memory_log.txt
+[2026-12-24 10:56:50] Allocated: 4 bytes to: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Deallocated: 4 bytes from: 2370024853424 [SINGLE]
+
+[2026-12-24 10:56:50] Allocated: 20 bytes to: 2370024819728 [ARRAY]
+
+[2026-12-24 10:56:50] Allocated: 200 bytes to: 2370024822640 [ARRAY]
+
+[2026-12-24 10:56:50] Allocated: 50 bytes to: 2370024808368 [ARRAY]
+
+[2026-12-24 10:56:50] Deallocated: 20 bytes from: 2370024819728 [ARRAY]
+
+[2026-12-24 10:56:50] Deallocated: 200 bytes from: 2370024822640 [ARRAY]
+
+[2026-12-24 10:56:50] Deallocated: 50 bytes from: 2370024808368 [ARRAY]
+
+[2026-12-24 11:13:55] Opened file: memory_log.txt
+[2026-12-24 11:13:55] Allocated: 4 bytes to: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Deallocated: 4 bytes from: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Allocated: 50 bytes to: 2266126084144 [ARRAY]
+
+[2026-12-24 11:13:55] Deallocated: 50 bytes from: 2266126084144 [ARRAY]
+
+[2026-12-24 11:13:55] Allocated: 4 bytes to: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Deallocated: 4 bytes from: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:13:55] File closed!
+
+[2026-12-24 11:13:55] Opened file: memory_log.txt
+[2026-12-24 11:13:55] Allocated: 4 bytes to: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Deallocated: 4 bytes from: 2266125889472 [SINGLE]
+
+[2026-12-24 11:13:55] Allocated: 20 bytes to: 2266126093568 [ARRAY]
+
+[2026-12-24 11:13:55] Allocated: 200 bytes to: 2266125921088 [ARRAY]
+
+[2026-12-24 11:13:55] Allocated: 50 bytes to: 2266126083824 [ARRAY]
+
+[2026-12-24 11:13:55] Deallocated: 20 bytes from: 2266126093568 [ARRAY]
+
+[2026-12-24 11:13:55] Deallocated: 200 bytes from: 2266125921088 [ARRAY]
+
+[2026-12-24 11:13:55] Deallocated: 50 bytes from: 2266126083824 [ARRAY]
+
+[2026-12-24 11:14:56] Opened file: memory_log.txt
+[2026-12-24 11:14:56] Allocated: 4 bytes to: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Deallocated: 4 bytes from: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Allocated: 50 bytes to: 1943551786608 [ARRAY]
+
+[2026-12-24 11:14:56] Deallocated: 50 bytes from: 1943551786608 [ARRAY]
+
+[2026-12-24 11:14:56] Allocated: 4 bytes to: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Deallocated: 4 bytes from: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Allocated: 568 bytes to: 1943551809088 [SINGLE]
+
+[2026-12-24 11:14:56] Allocated: 31 bytes to: 1943551651232 [SINGLE]
+
+[2026-12-24 11:14:56] Opened file: memory_log.txt
+[2026-12-24 11:14:56] Deallocated: 31 bytes from: 1943551651232 [SINGLE]
+
+[2026-12-24 11:14:56] Allocated: 4 bytes to: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Deallocated: 4 bytes from: 1943551831968 [SINGLE]
+
+[2026-12-24 11:14:56] Allocated: 20 bytes to: 1943551802128 [ARRAY]
+
+[2026-12-24 11:14:56] Allocated: 200 bytes to: 1943551813776 [ARRAY]
+
+[2026-12-24 11:14:56] Allocated: 50 bytes to: 1943551786928 [ARRAY]
+
+[2026-12-24 11:14:56] Deallocated: 20 bytes from: 1943551802128 [ARRAY]
+
+[2026-12-24 11:14:56] Deallocated: 200 bytes from: 1943551813776 [ARRAY]
+
+[2026-12-24 11:14:56] Deallocated: 50 bytes from: 1943551786928 [ARRAY]
+
+[2026-12-24 11:14:56] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:14:56] File closed!
+
+[2026-12-24 11:17:10] Opened file: memory_log.txt
+[2026-12-24 11:17:10] Allocated: 4 bytes to: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Deallocated: 4 bytes from: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Allocated: 50 bytes to: 2280557489552 [ARRAY]
+
+[2026-12-24 11:17:10] Deallocated: 50 bytes from: 2280557489552 [ARRAY]
+
+[2026-12-24 11:17:10] Allocated: 4 bytes to: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Deallocated: 4 bytes from: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Allocated: 568 bytes to: 2280557509920 [SINGLE]
+
+[2026-12-24 11:17:10] Allocated: 31 bytes to: 2280557352816 [SINGLE]
+
+[2026-12-24 11:17:10] Opened file: memory_log.txt
+[2026-12-24 11:17:10] Deallocated: 31 bytes from: 2280557352816 [SINGLE]
+
+[2026-12-24 11:17:10] Allocated: 4 bytes to: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Deallocated: 4 bytes from: 2280557535136 [SINGLE]
+
+[2026-12-24 11:17:10] Allocated: 20 bytes to: 2280557504448 [ARRAY]
+
+[2026-12-24 11:17:10] Allocated: 200 bytes to: 2280557516672 [ARRAY]
+
+[2026-12-24 11:17:10] Allocated: 50 bytes to: 2280557491088 [ARRAY]
+
+[2026-12-24 11:17:10] Deallocated: 20 bytes from: 2280557504448 [ARRAY]
+
+[2026-12-24 11:17:10] Deallocated: 200 bytes from: 2280557516672 [ARRAY]
+
+[2026-12-24 11:17:10] Deallocated: 50 bytes from: 2280557491088 [ARRAY]
+
+[2026-12-24 11:17:10] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:17:10] File closed!
+
+[2026-12-24 11:18:40] Opened file: memory_log.txt
+[2026-12-24 11:18:40] Allocated: 4 bytes to: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Deallocated: 4 bytes from: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Allocated: 50 bytes to: 2688317118368 [ARRAY]
+
+[2026-12-24 11:18:40] Deallocated: 50 bytes from: 2688317118368 [ARRAY]
+
+[2026-12-24 11:18:40] Allocated: 4 bytes to: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Deallocated: 4 bytes from: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Allocated: 568 bytes to: 2688317132640 [SINGLE]
+
+[2026-12-24 11:18:40] Allocated: 31 bytes to: 2688316974784 [SINGLE]
+
+[2026-12-24 11:18:40] Opened file: memory_log.txt
+[2026-12-24 11:18:40] Deallocated: 31 bytes from: 2688316974784 [SINGLE]
+
+[2026-12-24 11:18:40] Allocated: 4 bytes to: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Deallocated: 4 bytes from: 2688317157296 [SINGLE]
+
+[2026-12-24 11:18:40] Allocated: 20 bytes to: 2688317129120 [ARRAY]
+
+[2026-12-24 11:18:40] Deallocated: 20 bytes from: 2688317129120 [ARRAY]
+
+[2026-12-24 11:18:40] Allocated: 200 bytes to: 2688316944656 [ARRAY]
+
+[2026-12-24 11:18:40] Deallocated: 200 bytes from: 2688316944656 [ARRAY]
+
+[2026-12-24 11:18:40] Allocated: 50 bytes to: 2688317117088 [ARRAY]
+
+[2026-12-24 11:18:40] Deallocated: 50 bytes from: 2688317117088 [ARRAY]
+
+[2026-12-24 11:18:40] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:18:40] File closed!
+
+[2026-12-24 11:29:16] Opened file: memory_log.txt
+[2026-12-24 11:29:16] Allocated: 4 bytes to: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Deallocated: 4 bytes from: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Allocated: 50 bytes to: 2196083484880 [ARRAY]
+
+[2026-12-24 11:29:16] Deallocated: 50 bytes from: 2196083484880 [ARRAY]
+
+[2026-12-24 11:29:16] Allocated: 4 bytes to: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Deallocated: 4 bytes from: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Allocated: 4 bytes to: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Deallocated: 4 bytes from: 2196083306384 [SINGLE]
+
+[2026-12-24 11:29:16] Allocated: 20 bytes to: 2196083497344 [ARRAY]
+
+[2026-12-24 11:29:16] Deallocated: 20 bytes from: 2196083497344 [ARRAY]
+
+[2026-12-24 11:29:16] Allocated: 200 bytes to: 2196083504624 [ARRAY]
+
+[2026-12-24 11:29:16] Deallocated: 200 bytes from: 2196083504624 [ARRAY]
+
+[2026-12-24 11:29:16] Allocated: 50 bytes to: 2196083483920 [ARRAY]
+
+[2026-12-24 11:29:16] Deallocated: 50 bytes from: 2196083483920 [ARRAY]
+
+[2026-12-24 11:29:16] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:29:16] File closed!
+
+[2026-12-24 11:32:25] Opened file: memory_log.txt
+[2026-12-24 11:32:25] Allocated: 4 bytes to: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Deallocated: 4 bytes from: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Allocated: 50 bytes to: 2615841237808 [ARRAY]
+
+[2026-12-24 11:32:25] Deallocated: 50 bytes from: 2615841237808 [ARRAY]
+
+[2026-12-24 11:32:25] Allocated: 4 bytes to: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Deallocated: 4 bytes from: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Allocated: 4 bytes to: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Deallocated: 4 bytes from: 2615841279920 [SINGLE]
+
+[2026-12-24 11:32:25] Allocated: 20 bytes to: 2615841246928 [ARRAY]
+
+[2026-12-24 11:32:25] Deallocated: 20 bytes from: 2615841246928 [ARRAY]
+
+[2026-12-24 11:32:25] Allocated: 200 bytes to: 2615841250416 [ARRAY]
+
+[2026-12-24 11:32:25] Deallocated: 200 bytes from: 2615841250416 [ARRAY]
+
+[2026-12-24 11:32:25] Allocated: 50 bytes to: 2615841235440 [ARRAY]
+
+[2026-12-24 11:32:25] Deallocated: 50 bytes from: 2615841235440 [ARRAY]
+
+[2026-12-24 11:32:25] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:32:25] File closed!
+
+[2026-12-24 11:34:54] Opened file: memory_log.txt
+[2026-12-24 11:34:54] Allocated: 4 bytes to: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Deallocated: 4 bytes from: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Allocated: 50 bytes to: 1774519118560 [ARRAY]
+
+[2026-12-24 11:34:54] Deallocated: 50 bytes from: 1774519118560 [ARRAY]
+
+[2026-12-24 11:34:54] Allocated: 4 bytes to: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Deallocated: 4 bytes from: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Allocated: 4 bytes to: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Deallocated: 4 bytes from: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Allocated: 20 bytes to: 1774519131072 [ARRAY]
+
+[2026-12-24 11:34:54] Deallocated: 20 bytes from: 1774519131072 [ARRAY]
+
+[2026-12-24 11:34:54] Allocated: 200 bytes to: 1774519140576 [ARRAY]
+
+[2026-12-24 11:34:54] Deallocated: 200 bytes from: 1774519140576 [ARRAY]
+
+[2026-12-24 11:34:54] Allocated: 50 bytes to: 1774519120608 [ARRAY]
+
+[2026-12-24 11:34:54] Deallocated: 50 bytes from: 1774519120608 [ARRAY]
+
+[2026-12-24 11:34:54] Allocated: 4 bytes to: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Allocated: 31 bytes to: 1774518988336 [SINGLE]
+
+[2026-12-24 11:34:54] Allocated: 61 bytes to: 1774519116992 [SINGLE]
+
+[2026-12-24 11:34:54] Deallocated: 31 bytes from: 1774518988336 [SINGLE]
+
+[2026-12-24 11:34:54] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 11:34:54] Deallocated: 61 bytes from: 1774519116992 [SINGLE]
+
+[2026-12-24 11:34:54] Deallocated: 4 bytes from: 1774519016784 [SINGLE]
+
+[2026-12-24 11:34:54] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:34:54] File closed!
+
+[2026-12-24 11:48:58] Opened file: memory_log.txt
+[2026-12-24 11:48:58] Allocated: 4 bytes to: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Deallocated: 4 bytes from: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Allocated: 50 bytes to: 1517694403744 [ARRAY]
+
+[2026-12-24 11:48:58] Deallocated: 50 bytes from: 1517694403744 [ARRAY]
+
+[2026-12-24 11:48:58] Allocated: 4 bytes to: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Deallocated: 4 bytes from: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Allocated: 4 bytes to: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Deallocated: 4 bytes from: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Allocated: 20 bytes to: 1517694412288 [ARRAY]
+
+[2026-12-24 11:48:58] Deallocated: 20 bytes from: 1517694412288 [ARRAY]
+
+[2026-12-24 11:48:58] Allocated: 200 bytes to: 1517694246576 [ARRAY]
+
+[2026-12-24 11:48:58] Deallocated: 200 bytes from: 1517694246576 [ARRAY]
+
+[2026-12-24 11:48:58] Allocated: 50 bytes to: 1517694402528 [ARRAY]
+
+[2026-12-24 11:48:58] Deallocated: 50 bytes from: 1517694402528 [ARRAY]
+
+[2026-12-24 11:48:58] Allocated: 4 bytes to: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Allocated: 31 bytes to: 1517694271040 [SINGLE]
+
+[2026-12-24 11:48:58] Allocated: 61 bytes to: 1517694399936 [SINGLE]
+
+[2026-12-24 11:48:58] Deallocated: 31 bytes from: 1517694271040 [SINGLE]
+
+[2026-12-24 11:48:58] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 11:48:58] Deallocated: 61 bytes from: 1517694399936 [SINGLE]
+
+[2026-12-24 11:48:58] Deallocated: 4 bytes from: 1517694447504 [SINGLE]
+
+[2026-12-24 11:48:58] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:48:58] File closed!
+
+[2026-12-24 11:53:15] Opened file: memory_log.txt
+[2026-12-24 11:53:15] Allocated: 4 bytes to: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Deallocated: 4 bytes from: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Allocated: 50 bytes to: 2218711623936 [ARRAY]
+
+[2026-12-24 11:53:15] Deallocated: 50 bytes from: 2218711623936 [ARRAY]
+
+[2026-12-24 11:53:15] Allocated: 4 bytes to: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Deallocated: 4 bytes from: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Allocated: 4 bytes to: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Deallocated: 4 bytes from: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Allocated: 20 bytes to: 2218711632384 [ARRAY]
+
+[2026-12-24 11:53:15] Deallocated: 20 bytes from: 2218711632384 [ARRAY]
+
+[2026-12-24 11:53:15] Allocated: 200 bytes to: 2218711636608 [ARRAY]
+
+[2026-12-24 11:53:15] Deallocated: 200 bytes from: 2218711636608 [ARRAY]
+
+[2026-12-24 11:53:15] Allocated: 50 bytes to: 2218711623040 [ARRAY]
+
+[2026-12-24 11:53:15] Deallocated: 50 bytes from: 2218711623040 [ARRAY]
+
+[2026-12-24 11:53:15] Allocated: 4 bytes to: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Allocated: 31 bytes to: 2218711521664 [SINGLE]
+
+[2026-12-24 11:53:15] Allocated: 61 bytes to: 2218711618464 [SINGLE]
+
+[2026-12-24 11:53:15] Deallocated: 31 bytes from: 2218711521664 [SINGLE]
+
+[2026-12-24 11:53:15] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 11:53:15] Deallocated: 61 bytes from: 2218711618464 [SINGLE]
+
+[2026-12-24 11:53:15] Deallocated: 4 bytes from: 2218711666608 [SINGLE]
+
+[2026-12-24 11:53:15] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:53:15] File closed!
+
+[2026-12-24 11:54:36] Opened file: memory_log.txt
+[2026-12-24 11:54:36] Allocated: 4 bytes to: 1433480466000 [SINGLE]
+
+[2026-12-24 11:54:36] Deallocated: 4 bytes from: 1433480466000 [SINGLE]
+
+[2026-12-24 11:54:36] Allocated: 20 bytes to: 1433480584528 [ARRAY]
+
+[2026-12-24 11:54:36] Deallocated: 20 bytes from: 1433480584528 [ARRAY]
+
+[2026-12-24 11:54:36] Allocated: 200 bytes to: 1433480591552 [ARRAY]
+
+[2026-12-24 11:54:36] Deallocated: 200 bytes from: 1433480591552 [ARRAY]
+
+[2026-12-24 11:54:36] Allocated: 50 bytes to: 1433480574384 [ARRAY]
+
+[2026-12-24 11:54:36] Deallocated: 50 bytes from: 1433480574384 [ARRAY]
+
+[2026-12-24 11:54:36] Allocated: 4 bytes to: 1433480466000 [SINGLE]
+
+[2026-12-24 11:54:36] Allocated: 31 bytes to: 1433480439008 [SINGLE]
+
+[2026-12-24 11:54:36] Allocated: 61 bytes to: 1433480569824 [SINGLE]
+
+[2026-12-24 11:54:36] Deallocated: 31 bytes from: 1433480439008 [SINGLE]
+
+[2026-12-24 11:54:36] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 11:54:36] Deallocated: 61 bytes from: 1433480569824 [SINGLE]
+
+[2026-12-24 11:54:36] Deallocated: 4 bytes from: 1433480466000 [SINGLE]
+
+[2026-12-24 11:54:36] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:54:36] File closed!
+
+[2026-12-24 11:56:37] Opened file: memory_log.txt
+[2026-12-24 11:56:37] Allocated: 4 bytes to: 2420407890368 [SINGLE]
+
+[2026-12-24 11:56:37] Deallocated: 4 bytes from: 2420407890368 [SINGLE]
+
+[2026-12-24 11:56:37] Allocated: 20 bytes to: 2420408050832 [ARRAY]
+
+[2026-12-24 11:56:37] Deallocated: 20 bytes from: 2420408050832 [ARRAY]
+
+[2026-12-24 11:56:37] Allocated: 200 bytes to: 2420407892864 [ARRAY]
+
+[2026-12-24 11:56:37] Deallocated: 200 bytes from: 2420407892864 [ARRAY]
+
+[2026-12-24 11:56:37] Allocated: 50 bytes to: 2420408040240 [ARRAY]
+
+[2026-12-24 11:56:37] Deallocated: 50 bytes from: 2420408040240 [ARRAY]
+
+[2026-12-24 11:56:37] Allocated: 4 bytes to: 2420407890368 [SINGLE]
+
+[2026-12-24 11:56:37] Deallocated: 4 bytes from: 2420407890368 [SINGLE]
+
+[2026-12-24 11:56:37] Allocated: 74 bytes to: 2420407945152 [SINGLE]
+
+[2026-12-24 11:56:37] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:56:37] Deallocated: 74 bytes from: 2420407945152 [SINGLE]
+
+[2026-12-24 11:56:37] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:56:37] File closed!
+
+[2026-12-24 11:56:59] Opened file: memory_log.txt
+[2026-12-24 11:56:59] Allocated: 4 bytes to: 2548740386752 [SINGLE]
+
+[2026-12-24 11:56:59] Deallocated: 4 bytes from: 2548740386752 [SINGLE]
+
+[2026-12-24 11:56:59] Allocated: 20 bytes to: 2548740579760 [ARRAY]
+
+[2026-12-24 11:56:59] Deallocated: 20 bytes from: 2548740579760 [ARRAY]
+
+[2026-12-24 11:56:59] Allocated: 200 bytes to: 2548740584368 [ARRAY]
+
+[2026-12-24 11:56:59] Deallocated: 200 bytes from: 2548740584368 [ARRAY]
+
+[2026-12-24 11:56:59] Allocated: 50 bytes to: 2548740571120 [ARRAY]
+
+[2026-12-24 11:56:59] Deallocated: 50 bytes from: 2548740571120 [ARRAY]
+
+[2026-12-24 11:56:59] Allocated: 4 bytes to: 2548740386752 [SINGLE]
+
+[2026-12-24 11:56:59] Deallocated: 4 bytes from: 2548740386752 [SINGLE]
+
+[2026-12-24 11:56:59] Allocated: 74 bytes to: 2548740454528 [SINGLE]
+
+[2026-12-24 11:56:59] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:56:59] Deallocated: 74 bytes from: 2548740454528 [SINGLE]
+
+[2026-12-24 11:56:59] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:56:59] File closed!
+
+[2026-12-24 11:58:07] Opened file: memory_log.txt
+[2026-12-24 11:58:07] Allocated: 4 bytes to: 2343471356384 [SINGLE]
+
+[2026-12-24 11:58:07] Deallocated: 4 bytes from: 2343471356384 [SINGLE]
+
+[2026-12-24 11:58:07] Allocated: 20 bytes to: 2343471471936 [ARRAY]
+
+[2026-12-24 11:58:07] Deallocated: 20 bytes from: 2343471471936 [ARRAY]
+
+[2026-12-24 11:58:07] Allocated: 200 bytes to: 2343471293472 [ARRAY]
+
+[2026-12-24 11:58:07] Deallocated: 200 bytes from: 2343471293472 [ARRAY]
+
+[2026-12-24 11:58:07] Allocated: 50 bytes to: 2343471462240 [ARRAY]
+
+[2026-12-24 11:58:07] Deallocated: 50 bytes from: 2343471462240 [ARRAY]
+
+[2026-12-24 11:58:07] Allocated: 4 bytes to: 2343471356384 [SINGLE]
+
+[2026-12-24 11:58:07] Deallocated: 4 bytes from: 2343471356384 [SINGLE]
+
+[2026-12-24 11:58:07] Allocated: 74 bytes to: 2343471345984 [SINGLE]
+
+[2026-12-24 11:58:07] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:58:07] Deallocated: 74 bytes from: 2343471345984 [SINGLE]
+
+[2026-12-24 11:58:07] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:58:07] File closed!
+
+[2026-12-24 11:59:57] Opened file: memory_log.txt
+[2026-12-24 11:59:57] Allocated: 4 bytes to: 2231220993952 [SINGLE]
+
+[2026-12-24 11:59:57] Deallocated: 4 bytes from: 2231220993952 [SINGLE]
+
+[2026-12-24 11:59:57] Allocated: 20 bytes to: 2231220955424 [ARRAY]
+
+[2026-12-24 11:59:57] Deallocated: 20 bytes from: 2231220955424 [ARRAY]
+
+[2026-12-24 11:59:57] Allocated: 200 bytes to: 2231220774128 [ARRAY]
+
+[2026-12-24 11:59:57] Deallocated: 200 bytes from: 2231220774128 [ARRAY]
+
+[2026-12-24 11:59:57] Allocated: 50 bytes to: 2231220943648 [ARRAY]
+
+[2026-12-24 11:59:57] Deallocated: 50 bytes from: 2231220943648 [ARRAY]
+
+[2026-12-24 11:59:57] Allocated: 4 bytes to: 2231220993952 [SINGLE]
+
+[2026-12-24 11:59:57] Deallocated: 4 bytes from: 2231220993952 [SINGLE]
+
+[2026-12-24 11:59:57] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 11:59:57] File closed!
+
+[2026-12-24 12:04:51] Opened file: memory_log.txt
+[2026-12-24 12:04:51] Allocated: 4 bytes to: 2543440496576 [SINGLE]
+
+[2026-12-24 12:04:51] Deallocated: 4 bytes from: 2543440496576 [SINGLE]
+
+[2026-12-24 12:04:51] Allocated: 20 bytes to: 2543440618080 [ARRAY]
+
+[2026-12-24 12:04:51] Deallocated: 20 bytes from: 2543440618080 [ARRAY]
+
+[2026-12-24 12:04:51] Allocated: 200 bytes to: 2543440623360 [ARRAY]
+
+[2026-12-24 12:04:51] Deallocated: 200 bytes from: 2543440623360 [ARRAY]
+
+[2026-12-24 12:04:51] Allocated: 50 bytes to: 2543440603696 [ARRAY]
+
+[2026-12-24 12:04:51] Deallocated: 50 bytes from: 2543440603696 [ARRAY]
+
+[2026-12-24 12:04:51] Allocated: 4 bytes to: 2543440496576 [SINGLE]
+
+[2026-12-24 12:04:51] Deallocated: 4 bytes from: 2543440496576 [SINGLE]
+
+[2026-12-24 12:04:51] Allocated: 74 bytes to: 2543440487968 [SINGLE]
+
+[2026-12-24 12:04:51] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 12:04:51] Deallocated: 74 bytes from: 2543440487968 [SINGLE]
+
+[2026-12-24 12:04:51] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 12:04:51] File closed!
+
+[2026-12-24 12:05:16] Opened file: memory_log.txt
+[2026-12-24 12:05:16] Allocated: 4 bytes to: 3010124861360 [SINGLE]
+
+[2026-12-24 12:05:16] Deallocated: 4 bytes from: 3010124861360 [SINGLE]
+
+[2026-12-24 12:05:16] Allocated: 20 bytes to: 3010124831888 [ARRAY]
+
+[2026-12-24 12:05:16] Deallocated: 20 bytes from: 3010124831888 [ARRAY]
+
+[2026-12-24 12:05:16] Allocated: 200 bytes to: 3010124838560 [ARRAY]
+
+[2026-12-24 12:05:16] Deallocated: 200 bytes from: 3010124838560 [ARRAY]
+
+[2026-12-24 12:05:16] Allocated: 50 bytes to: 3010124817088 [ARRAY]
+
+[2026-12-24 12:05:16] Deallocated: 50 bytes from: 3010124817088 [ARRAY]
+
+[2026-12-24 12:05:16] Allocated: 4 bytes to: 3010124861360 [SINGLE]
+
+[2026-12-24 12:05:16] Allocated: 31 bytes to: 3010124679280 [SINGLE]
+
+[2026-12-24 12:05:16] Allocated: 61 bytes to: 3010124810336 [SINGLE]
+
+[2026-12-24 12:05:16] Deallocated: 31 bytes from: 3010124679280 [SINGLE]
+
+[2026-12-24 12:05:16] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 12:05:16] Deallocated: 61 bytes from: 3010124810336 [SINGLE]
+
+[2026-12-24 12:05:16] Deallocated: 4 bytes from: 3010124861360 [SINGLE]
+
+[2026-12-24 12:05:16] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 12:05:16] File closed!
+
+[2026-12-24 12:07:55] Opened file: memory_log.txt
+[2026-12-24 12:07:55] Allocated: 4 bytes to: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] Deallocated: 4 bytes from: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] Allocated: 20 bytes to: 2056657168080 [ARRAY]
+
+[2026-12-24 12:07:55] Deallocated: 20 bytes from: 2056657168080 [ARRAY]
+
+[2026-12-24 12:07:55] Allocated: 200 bytes to: 2056657173152 [ARRAY]
+
+[2026-12-24 12:07:55] Deallocated: 200 bytes from: 2056657173152 [ARRAY]
+
+[2026-12-24 12:07:55] Allocated: 50 bytes to: 2056657160224 [ARRAY]
+
+[2026-12-24 12:07:55] Deallocated: 50 bytes from: 2056657160224 [ARRAY]
+
+[2026-12-24 12:07:55] Allocated: 4 bytes to: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] Allocated: 31 bytes to: 2056657026432 [SINGLE]
+
+[2026-12-24 12:07:55] Allocated: 61 bytes to: 2056657051472 [SINGLE]
+
+[2026-12-24 12:07:55] Deallocated: 31 bytes from: 2056657026432 [SINGLE]
+
+[2026-12-24 12:07:55] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 12:07:55] Deallocated: 61 bytes from: 2056657051472 [SINGLE]
+
+[2026-12-24 12:07:55] Deallocated: 4 bytes from: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] Allocated: 4 bytes to: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] Deallocated: 4 bytes from: 2056657203120 [SINGLE]
+
+[2026-12-24 12:07:55] ERROR!
+[2026-12-24 12:07:55] Memory allocation 2056657203120 not found!
+[2026-12-24 12:07:55] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 12:07:55] File closed!
+
+[2026-12-24 12:13:21] Opened file: memory_log.txt
+[2026-12-24 12:13:21] Allocated: 4 bytes to: 2684975127856 [SINGLE]
+
+[2026-12-24 12:13:21] Deallocated: 4 bytes from: 2684975127856 [SINGLE]
+
+[2026-12-24 12:13:21] Allocated: 20 bytes to: 2684975241536 [ARRAY]
+
+[2026-12-24 12:13:21] Deallocated: 20 bytes from: 2684975241536 [ARRAY]
+
+[2026-12-24 12:13:21] Allocated: 200 bytes to: 2684975251680 [ARRAY]
+
+[2026-12-24 12:13:21] Deallocated: 200 bytes from: 2684975251680 [ARRAY]
+
+[2026-12-24 12:13:21] Allocated: 50 bytes to: 2684975230752 [ARRAY]
+
+[2026-12-24 12:13:21] Deallocated: 50 bytes from: 2684975230752 [ARRAY]
+
+[2026-12-24 12:13:21] Allocated: 4 bytes to: 2684975127856 [SINGLE]
+
+[2026-12-24 12:13:21] Allocated: 31 bytes to: 2684975100016 [SINGLE]
+
+[2026-12-24 12:13:21] Allocated: 61 bytes to: 2684975225696 [SINGLE]
+
+[2026-12-24 12:13:21] Deallocated: 31 bytes from: 2684975100016 [SINGLE]
+
+[2026-12-24 12:13:21] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 12:13:21] Deallocated: 61 bytes from: 2684975225696 [SINGLE]
+
+[2026-12-24 12:13:21] Deallocated: 4 bytes from: 2684975127856 [SINGLE]
+
+[2026-12-24 12:13:21] Allocated: 33 bytes to: 2684975099584 [SINGLE]
+
+[2026-12-24 12:13:21] Size must not be equal to zero!
+
+[2026-12-24 12:13:21] Deallocated: 33 bytes from: 2684975099584 [SINGLE]
+
+[2026-12-24 12:13:21] Memory allocation/deallocation was successful. No memory leaks detected!
+
+[2026-12-24 12:13:21] File closed!
+
+[2026-12-24 12:16:55] Opened file: memory_log.txt
+[2026-12-24 12:16:55] Allocated: 4 bytes to: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 4 bytes from: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 20 bytes to: 2495560665792 [ARRAY]
+
+[2026-12-24 12:16:55] Deallocated: 20 bytes from: 2495560665792 [ARRAY]
+
+[2026-12-24 12:16:55] Allocated: 200 bytes to: 2495560490816 [ARRAY]
+
+[2026-12-24 12:16:55] Deallocated: 200 bytes from: 2495560490816 [ARRAY]
+
+[2026-12-24 12:16:55] Allocated: 50 bytes to: 2495560655072 [ARRAY]
+
+[2026-12-24 12:16:55] Deallocated: 50 bytes from: 2495560655072 [ARRAY]
+
+[2026-12-24 12:16:55] Allocated: 4 bytes to: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 31 bytes to: 2495560524432 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 61 bytes to: 2495560650640 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 31 bytes from: 2495560524432 [SINGLE]
+
+[2026-12-24 12:16:55] Total number of leaks: 1 , total bytes: 4 KB.
+[2026-12-24 12:16:55] Deallocated: 61 bytes from: 2495560650640 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 4 bytes from: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 96 bytes to: 2495560671552 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 31 bytes to: 2495560523616 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 61 bytes to: 2495560648880 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 31 bytes from: 2495560523616 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 5 bytes to: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 61 bytes from: 2495560648880 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 5 bytes from: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] ERROR!
+[2026-12-24 12:16:55] Memory allocation 2495560699824 not found!
+[2026-12-24 12:16:55] Allocated: 4 bytes to: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 31 bytes to: 2495560524336 [SINGLE]
+
+[2026-12-24 12:16:55] Allocated: 61 bytes to: 2495560652240 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 31 bytes from: 2495560524336 [SINGLE]
+
+[2026-12-24 12:16:55] Deallocated: 4 bytes from: 2495560699824 [SINGLE]
+
+[2026-12-24 12:16:55] ERROR!
+[2026-12-24 12:16:55] Memory allocation 2495560671440 not found!
+[2026-12-24 12:16:55] Deallocated: 61 bytes from: 2495560652240 [SINGLE]
+
+[2026-12-24 12:16:55] Total number of leaks: 1 , total bytes: 96 KB.
+[2026-12-24 12:16:55] File closed!
+

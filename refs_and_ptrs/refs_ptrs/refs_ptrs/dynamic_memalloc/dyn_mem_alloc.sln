@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12402.416 oobstable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "dyn_mem_alloc", "dyn_mem_alloc.vcxproj", "{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{64CB6E92-8480-4009-9BA8-8B991A1C090E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Debug|x64.ActiveCfg = Debug|x64
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Debug|x64.Build.0 = Debug|x64
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Debug|x86.ActiveCfg = Debug|Win32
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Debug|x86.Build.0 = Debug|Win32
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Release|x64.ActiveCfg = Release|x64
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Release|x64.Build.0 = Release|x64
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Release|x86.ActiveCfg = Release|Win32
+		{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B08EB79-D713-4437-8119-8D28107C95DD}
+	EndGlobalSection
+EndGlobal

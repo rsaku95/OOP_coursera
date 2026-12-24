@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "dyn_mem_alloc\\x64\\Debug\\lab2.obj",
+            "outputs": [
+                "dyn_mem_alloc\\x64\\Debug\\lab2.cpp.obj.dt.module.json",
+                "dyn_mem_alloc\\x64\\Debug\\lab2.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

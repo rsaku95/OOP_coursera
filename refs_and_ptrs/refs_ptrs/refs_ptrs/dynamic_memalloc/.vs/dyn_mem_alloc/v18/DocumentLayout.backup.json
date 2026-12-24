@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\OOP_coursera\\refs_and_ptrs\\refs_ptrs\\refs_ptrs\\dynamic_memalloc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}|dyn_mem_alloc.vcxproj|C:\\Users\\PC\\source\\repos\\OOP_coursera\\refs_and_ptrs\\refs_ptrs\\refs_ptrs\\dynamic_memalloc\\lab1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5E1ACA2A-B7BC-B04D-7134-BDA25BD4662F}|dyn_mem_alloc.vcxproj|solutionrelative:lab1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab1.cpp",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\OOP_coursera\\refs_and_ptrs\\refs_ptrs\\refs_ptrs\\dynamic_memalloc\\lab1.cpp",
+              "RelativeDocumentMoniker": "lab1.cpp",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\OOP_coursera\\refs_and_ptrs\\refs_ptrs\\refs_ptrs\\dynamic_memalloc\\lab1.cpp",
+              "RelativeToolTip": "lab1.cpp",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAAACQBAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-12T20:04:14.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
